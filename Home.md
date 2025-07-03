@@ -1,6 +1,6 @@
 # Concept
 
-- How it works ?
+- [How it works ?](https://github.com/Fred-Vatin/run-yt-dlp-from-browser/wiki/Concept)
 
 # How to install ?
 
