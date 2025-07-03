@@ -2,6 +2,14 @@
 
 - [How it works ?](https://github.com/Fred-Vatin/run-yt-dlp-from-browser/wiki/Concept)
 
+## Requirement
+
+- Install `yt-dlp` command on your OS globally
+- Install Tampermonkey on your browser
+- Using Windows Terminal
+- Install Powershell 7
+- Allow Powershell scripts to run
+
 ## How to install ?
 
 - Install command handler script
