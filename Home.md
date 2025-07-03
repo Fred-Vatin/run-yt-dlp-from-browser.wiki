@@ -5,6 +5,7 @@
 ## Requirement
 
 - Install `yt-dlp` command on your OS globally
+   - (optional) install **YDL-UI**
 - Install **Tampermonkey** on your browser
 - Using **Windows Terminal**
 - Install **Powershell 7**
