@@ -48,7 +48,7 @@ Don’t use scripts that are not easy to read and understand. This repo provides
 ## Limitations
 - The application must be installed on the user's device for the protocol to work.
 - Not all browsers or platforms handle custom protocols consistently.
-   - Tested successfully on Firefox, Edge and Vivaldi on Windows 10. Create an issue to report a failure on another setup.
+   - _Tested successfully on Firefox, Edge and Vivaldi on Windows 10. Create an issue to report a failure on another setup._
 - If multiple applications register the same scheme, conflicts may arise.
 
 In summary, custom URL protocols provide a powerful way to bridge web and native applications, enabling seamless interactions but requiring careful implementation to ensure security and compatibility.
