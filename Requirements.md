@@ -121,8 +121,10 @@ winget.exe install --id "Gyan.FFmpeg" --exact --source winget --accept-source-ag
 ```
 
 ```
-winget.exe uninstall --id "yt-dlp.yt-dlp" --exact --source winget --accept-source-agreements --disable-interactivity --silent  
+winget.exe install --id "yt-dlp.yt-dlp" --exact --source winget --accept-source-agreements --disable-interactivity --silent  --accept-package-agreements --force  
 ```
+
+---
 
 ### Check `yt-dlp` installation
 
