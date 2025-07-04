@@ -7,6 +7,7 @@
 - Using **Windows Terminal**
 - (Optional but recommended) Install **UniGetUI**
 - Install **Powershell 7**
+   - Setup **Terminal** to use **Powershell 7**
 - Allow Powershell **scripts** to run
 - Install `yt-dlp` command on your OS globally
    - (optional) install **YDL-UI**
