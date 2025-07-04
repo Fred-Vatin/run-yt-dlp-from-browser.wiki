@@ -69,9 +69,11 @@ Add a new profile
 Set it up like this
 ![image](https://github.com/user-attachments/assets/dbfe02c3-7c4b-41a0-b890-4b97f13fc621)
 
-| Name         | `Powershell 7` (or `pwsh` if your prefer) |
-| Command line | `pwsh`                                    |
-| Icon         | `ms-appx:///ProfileIcons/pwsh.png`        |
+
+| Name         | `Powershell 7` (or `pwsh` if you prefer) |
+| Command line | `pwsh`                                   |
+| Icon         | `ms-appx:///ProfileIcons/pwsh.png`       |
+
 
 Duplicate this profile and name it: `Powershell 7 [admin]`. Check the `Run this profile as administrator`.
 
