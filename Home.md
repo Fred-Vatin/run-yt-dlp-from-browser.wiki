@@ -4,6 +4,7 @@
 
 ## Requirement
 
+- (Optional but recommended) Install a Nerd Font
 - Using **Windows Terminal**
 - (Optional but recommended) Install **UniGetUI**
 - Install **Powershell 7**
