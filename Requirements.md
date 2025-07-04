@@ -30,6 +30,8 @@ So while you are in the **Microsoft Store**, install **[UniGetUI](https://apps.m
 
 ## Install **Powershell 7**
 
+Use one of these install methods.
+
 #### Using **UniGetUI**
 
 ![image](https://github.com/user-attachments/assets/ad8d1f88-9556-4ad2-9b98-13376bf33563)
@@ -99,6 +101,8 @@ If later, you still have problem to run `.ps1` script, re-run those commands cha
 
 ## Install `yt-dlp` and its dependencies on your OS globally
 
+Use one of these methods.
+
 #### Using **UniGetUI**
 
 First, you also need to install `ffmpeg`. FFmpeg is required by `yt-dlp` to handle **audio and video post-processing**, such as merging separate audio/video streams, converting formats, or embedding metadata. It acts as a powerful backend for these essential tasks after the initial download. Be sure to install the winget version:
@@ -115,6 +119,7 @@ Run those commands successively in your terminal **as administrator**, using pws
 ```
 winget.exe install --id "Gyan.FFmpeg" --exact --source winget --accept-source-agreements --disable-interactivity --silent  --accept-package-agreements --force
 ```
+
 ```
 winget.exe uninstall --id "yt-dlp.yt-dlp" --exact --source winget --accept-source-agreements --disable-interactivity --silent  
 ```
@@ -162,6 +167,7 @@ If not add them. Right click on path and select `add value`. After you checked t
 ```
 %localappdata%\Microsoft\WinGet\Packages\Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe\ffmpeg-7.1.1-full_build\bin
 ```
+
 ```
 %localappdata%\Microsoft\WinGet\Packages\yt-dlp.yt-dlp_Microsoft.Winget.Source_8wekyb3d8bbwe
 ```
