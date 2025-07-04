@@ -46,7 +46,9 @@ winget install -e --id Microsoft.PowerShell --scope machine
 
 `--scope machine` tells winget to install Powershell for all users.
 
-### Setup **Terminal** to use **Powershell 7**
+---
+
+## Setup **Terminal** to use **Powershell 7**
 
 After you install Pwsh 7, reboot if you’re asked to. Then open **Window Terminal**. You need to add a profile for Pwsh.
 
