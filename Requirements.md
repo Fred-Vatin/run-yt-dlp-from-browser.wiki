@@ -64,7 +64,7 @@ Add a new profile
 Set it up like this
 ![image](https://github.com/user-attachments/assets/dbfe02c3-7c4b-41a0-b890-4b97f13fc621)
 
-Name         : Powershell 7
+Name         : Powershell 7 (or pwsh if your prefer)
 Command line : pwsh
 Icon         : ms-appx:///ProfileIcons/pwsh.png
 
@@ -73,8 +73,104 @@ Duplicate this profile and name it: `Powershell 7 [admin]`. Check the `Run this 
 (optional) Set it as the default at startup
 ![image](https://github.com/user-attachments/assets/83da8062-3150-480c-a626-150bced09ddf)
 
+Windows Terminal should have added some other profiles. Select the one named `Command prompt` or `CMD`. Set it up like this:
+![image](https://github.com/user-attachments/assets/ab55131a-861e-4c46-906d-a7217e324c87)
+
+---
+
+## Allow Powershell scripts to run
+
+Open your terminal. It should open a tab with your pwsh profile by default. If not, open a new tab with the pwsh profile.
+![image](https://github.com/user-attachments/assets/a728a2bc-2054-4f18-a4e4-1445a8eb9e89)
+
+Run the command `Get-ExecutionPolicy -Scope LocalMachine`. If the output is not `RemoteSigned` then run this command:
+```
+Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope LocalMachine
+```
+
+If later, you still have problem to run `.ps1` script, re-run those commands changing the scope for `-Scope CurrentUser`.
 
 ---
 
 ## Install `yt-dlp` and its dependencies on your OS globally
 
+#### Using **UniGetUI**
+
+First, you also need to install `ffmpeg`. FFmpeg is required by `yt-dlp` to handle **audio and video post-processing**, such as merging separate audio/video streams, converting formats, or embedding metadata. It acts as a powerful backend for these essential tasks after the initial download. Be sure to install the winget version:
+
+![image](https://github.com/user-attachments/assets/d0b48e51-495b-4859-9686-6656cffcb02c)
+
+Then install `yt-dlp`
+
+![image](https://github.com/user-attachments/assets/221156fb-5b10-410e-a3aa-e15d7a506517)
+
+#### Using **Winget**
+
+Run those commands successively in your terminal **as administrator**, using pwsh profile.
+```
+winget.exe install --id "Gyan.FFmpeg" --exact --source winget --accept-source-agreements --disable-interactivity --silent  --accept-package-agreements --force
+```
+```
+winget.exe uninstall --id "yt-dlp.yt-dlp" --exact --source winget --accept-source-agreements --disable-interactivity --silent  
+```
+
+### Check `yt-dlp` installation
+
+If your terminal was opened, open a new tab with your pwsh profile and run those commands successively:
+
+```
+yt-dlp --update
+```
+
+It should output something like
+```
+Latest version: stable@2025.06.30 from yt-dlp/yt-dlp
+yt-dlp is up to date (stable@2025.06.30 from yt-dlp/yt-dlp)
+```
+or update to the last version.
+
+Run
+```
+ffmpeg -version
+```
+
+If those commands returns an error like `yt-dlp` or `ffmpeg` is not known as a command, then open your file explorer paste `%LocalAppData%\Microsoft\WinGet\Packages` in the address bar and press Enter. You should check if the folders name.
+
+![image](https://github.com/user-attachments/assets/1224ab19-8e70-4ad5-9e79-1f9325f03bfa)
+
+If there is no`yt-dlp` and `ffmpeg`, then install failed. Try to install again using winget method above and check if there are errors.
+
+If the folders exists and content the expected `.exe` files, then the problem is there were not added to the user path.
+
+#### Check path
+
+Download **Rapid Environment Editor** zip or setup.exe. Right click the package and be sure to unblock if necessary.
+
+![image](https://github.com/user-attachments/assets/0aeb4dec-7332-41f5-b402-24b4ae82d399)
+
+Install and run as administrator. Unfold user path and check if path to `yt-dlp` and `ffmpeg` exist.
+
+![image](https://github.com/user-attachments/assets/8bb6c940-43ab-476a-93bd-be05349eca31)
+
+If not add them. Right click on path and select `add value`. After you checked those path exists in your file explorer, add them one by one:
+
+```
+%localappdata%\Microsoft\WinGet\Packages\Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe\ffmpeg-7.1.1-full_build\bin
+```
+```
+%localappdata%\Microsoft\WinGet\Packages\yt-dlp.yt-dlp_Microsoft.Winget.Source_8wekyb3d8bbwe
+```
+
+Don’t forget to save:
+
+![image](https://github.com/user-attachments/assets/489af302-cc6a-4ed0-a371-2f1daf2cecb5)
+
+
+
+
+
+
+
+
+
+ and open it as administrator.
