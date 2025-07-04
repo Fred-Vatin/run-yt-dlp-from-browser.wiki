@@ -34,7 +34,7 @@ So while you are in the **Microsoft Store**, install **[UniGetUI](https://apps.m
 
 ![image](https://github.com/user-attachments/assets/ad8d1f88-9556-4ad2-9b98-13376bf33563)
 
-Install the **winget** version as administrator
+Install the **winget** version as administrator. Be sure to select the one whose ID is `Microsoft.Powershell`.
 ![image](https://github.com/user-attachments/assets/f8ffb2c8-142f-4def-8e8e-14d038aaf12e)
 
 #### Using Winget
