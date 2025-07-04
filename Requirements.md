@@ -152,7 +152,7 @@ If those commands returns an error like `yt-dlp` or `ffmpeg` is not known as a c
 
 ![image](https://github.com/user-attachments/assets/1224ab19-8e70-4ad5-9e79-1f9325f03bfa)
 
-If there is no `yt-dlp` and `ffmpeg`, then install failed. Try to install again using winget method above and check if there are errors.
+If there is no `yt-dlp` and `ffmpeg`, then install failed. Try to install again using winget method above and check if there are errors returned in the terminal during install.
 
 If the folders exists and contain the expected `.exe` files, then the problem is there were not added to the user path.
 
