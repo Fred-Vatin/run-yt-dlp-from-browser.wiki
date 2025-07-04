@@ -148,7 +148,7 @@ Run
 ffmpeg -version
 ```
 
-If those commands returns an error like `yt-dlp` or `ffmpeg` is not known as a command, then open your file explorer paste `%LocalAppData%\Microsoft\WinGet\Packages` in the address bar and press Enter. You should check if the folders name.
+If those commands returns an error like `yt-dlp` or `ffmpeg` is not known as a command, then open your file explorer paste `%LocalAppData%\Microsoft\WinGet\Packages` in the address bar and press Enter. You should check the folder names.
 
 ![image](https://github.com/user-attachments/assets/1224ab19-8e70-4ad5-9e79-1f9325f03bfa)
 
