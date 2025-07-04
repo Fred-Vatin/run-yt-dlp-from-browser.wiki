@@ -6,7 +6,7 @@
 
 ## [Requirement](https://github.com/Fred-Vatin/run-yt-dlp-from-browser/wiki/Requirements)
 
-If you already have `yt-dlp`, `ffmpeg` and `pwsh` installed in your path and you know those commands work on your system, you can skip this section.
+If you already have `yt-dlp`, `ffmpeg` and `pwsh` installed in your path and you know those commands work on your system, and you have Tampermonkey extension or equivalent already installed on your browser, you can skip this section.
 
 - [(Optional but recommended) Install a Nerd Font](https://github.com/Fred-Vatin/run-yt-dlp-from-browser/wiki/Requirements#optional-but-recommended-install-a-nerd-font)
 - [Using **Windows Terminal**](https://github.com/Fred-Vatin/run-yt-dlp-from-browser/wiki/Requirements#using-windows-terminal)
