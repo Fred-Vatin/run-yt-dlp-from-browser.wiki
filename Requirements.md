@@ -158,7 +158,7 @@ If the folders exist and contain the expected `.exe` files, then the problem is 
 
 #### Check path
 
-Download **Rapid Environment Editor** _zip_ or _setup.exe_. Right click the package and be sure to **unblock** if necessary.
+Download **[Rapid Environment Editor](https://www.rapidee.com/en/download)** _zip_ or _setup.exe_. Right click the package and be sure to **unblock** if necessary.
 
 ![image](https://github.com/user-attachments/assets/0aeb4dec-7332-41f5-b402-24b4ae82d399)
 
