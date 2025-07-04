@@ -128,7 +128,7 @@ winget.exe install --id "yt-dlp.yt-dlp" --exact --source winget --accept-source-
 
 ### Check `yt-dlp` installation
 
-Before anything, sign out from Windows and sign in to be sure to reload some system variables.
+Before anything, sign out from Windows and sign in to be sure to reload all system variables.
 
 If your terminal was opened, open a new tab with your pwsh profile and run those commands successively:
 
