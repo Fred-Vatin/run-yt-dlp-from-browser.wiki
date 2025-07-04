@@ -2,6 +2,8 @@
 
 - [How it works ?](https://github.com/Fred-Vatin/run-yt-dlp-from-browser/wiki/Concept)
 
+---
+
 ## [Requirement](https://github.com/Fred-Vatin/run-yt-dlp-from-browser/wiki/Requirements)
 
 If you already have `yt-dlp`, `ffmpeg` and `pwsh` installed in your path and you know those commands work on your system, you can skip this section.
@@ -16,16 +18,26 @@ If you already have `yt-dlp`, `ffmpeg` and `pwsh` installed in your path and you
    - (optional) install **YDL-UI**
 - Install **Tampermonkey** on your browser
 
+---
+
 ## How to install ?
 
 - Install command handler script
 - Install userscript
+
+---
 
 ## How to setup and use ?
 
 - Setup command handler script
 - Setup userscript
 
+---
+
 ## Make your own command handler
 
 - How to fork this repo ?
+
+---
+
+Trouble shooting
