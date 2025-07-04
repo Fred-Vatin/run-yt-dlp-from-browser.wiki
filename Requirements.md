@@ -115,7 +115,7 @@ Then install `yt-dlp`
 
 #### Using **Winget**
 
-Run those commands successively in your terminal **as administrator**, using pwsh profile.
+Run those commands successively in your terminal (**DO NOT RUN IT as administrator**), using pwsh profile.
 ```
 winget.exe install --id "Gyan.FFmpeg" --exact --source winget --accept-source-agreements --disable-interactivity --silent  --accept-package-agreements --force
 ```
@@ -127,6 +127,8 @@ winget.exe install --id "yt-dlp.yt-dlp" --exact --source winget --accept-source-
 ---
 
 ### Check `yt-dlp` installation
+
+Before anything, sign out from Windows and sign in to be sure to reload some system variables.
 
 If your terminal was opened, open a new tab with your pwsh profile and run those commands successively:
 
@@ -152,11 +154,11 @@ If those commands returns an error like `yt-dlp` or `ffmpeg` is not known as a c
 
 If there is no`yt-dlp` and `ffmpeg`, then install failed. Try to install again using winget method above and check if there are errors.
 
-If the folders exists and content the expected `.exe` files, then the problem is there were not added to the user path.
+If the folders exists and contain the expected `.exe` files, then the problem is there were not added to the user path.
 
 #### Check path
 
-Download **Rapid Environment Editor** zip or setup.exe. Right click the package and be sure to unblock if necessary.
+Download **Rapid Environment Editor** _zip_ or _setup.exe_. Right click the package and be sure to **unblock** if necessary.
 
 ![image](https://github.com/user-attachments/assets/0aeb4dec-7332-41f5-b402-24b4ae82d399)
 
@@ -164,7 +166,7 @@ Install and run as administrator. Unfold user path and check if path to `yt-dlp`
 
 ![image](https://github.com/user-attachments/assets/8bb6c940-43ab-476a-93bd-be05349eca31)
 
-If not add them. Right click on path and select `add value`. After you checked those path exists in your file explorer, add them one by one:
+If not add them. Right click on path and select `add value`. After you checked those path exists in your file explorer and contain `.exe`, add them one by one:
 
 ```
 %localappdata%\Microsoft\WinGet\Packages\Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe\ffmpeg-7.1.1-full_build\bin
@@ -178,4 +180,4 @@ Don’t forget to save:
 
 ![image](https://github.com/user-attachments/assets/489af302-cc6a-4ed0-a371-2f1daf2cecb5)
 
-[Check again](https://github.com/Fred-Vatin/run-yt-dlp-from-browser/wiki/Requirements#check-yt-dlp-installation) if it works.
+Sign out/sign in again in Windows and [check again](https://github.com/Fred-Vatin/run-yt-dlp-from-browser/wiki/Requirements#check-yt-dlp-installation) if it works.
