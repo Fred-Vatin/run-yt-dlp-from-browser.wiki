@@ -1,12 +1,3 @@
-# title 1
-
-## title 2
-
-### title 3
-
-#### title 4
-
-
 ## (Optional but recommended) Install a Nerd Font
 
 [Nerd Fonts](https://www.nerdfonts.com/#features) patches developer targeted fonts with a high number of glyphs (icons). Specifically to add a high number of extra glyphs from popular ‘iconic fonts’ such as [Font Awesome](https://github.com/FortAwesome/Font-Awesome), [Devicons](http://vorillaz.github.io/devicons/), [Octicons](https://github.com/github/octicons), and others.
@@ -174,12 +165,4 @@ Don’t forget to save:
 
 ![image](https://github.com/user-attachments/assets/489af302-cc6a-4ed0-a371-2f1daf2cecb5)
 
-
-
-
-
-
-
-
-
- and open it as administrator.
+[Check again](https://github.com/Fred-Vatin/run-yt-dlp-from-browser/wiki/Requirements#check-yt-dlp-installation) if it works.
