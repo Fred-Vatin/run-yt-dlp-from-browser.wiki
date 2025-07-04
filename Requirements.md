@@ -39,7 +39,7 @@ Install the **winget** version as administrator. Be sure to select the one whose
 
 #### Using Winget
 
-Open a terminal as admin and use this command 
+Open a terminal **as administrator** and use this command 
 ```
 winget install -e --id Microsoft.PowerShell --scope machine
 ```
