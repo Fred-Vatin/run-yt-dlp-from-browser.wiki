@@ -24,7 +24,7 @@ On Windows 10, you need to install it. Just open the **Microsoft Store** and loo
 
 If an application can be installed using the Winget command line, this UI can be helpful to search/install/update Windows/Python/Powershell/Rust/NodeJS applications and packages.
 
-So while you are at in the **Microsoft Store**, install **[UniGetUI](https://apps.microsoft.com/detail/XPFFTQ032PTPHF)**.
+So while you are in the **Microsoft Store**, install **[UniGetUI](https://apps.microsoft.com/detail/XPFFTQ032PTPHF)**.
 
 ---
 
