@@ -1,3 +1,12 @@
+# title 1
+
+## title 2
+
+### title 3
+
+#### title 4
+
+
 ## (Optional but recommended) Install a Nerd Font
 
 [Nerd Fonts](https://www.nerdfonts.com/#features) patches developer targeted fonts with a high number of glyphs (icons). Specifically to add a high number of extra glyphs from popular ‘iconic fonts’ such as [Font Awesome](https://github.com/FortAwesome/Font-Awesome), [Devicons](http://vorillaz.github.io/devicons/), [Octicons](https://github.com/github/octicons), and others.
