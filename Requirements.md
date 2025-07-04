@@ -39,7 +39,10 @@ Install the **winget** version as administrator. Be sure to select the one whose
 
 #### Using Winget
 
-Open a terminal as admin and use this command `winget install -e --id Microsoft.PowerShell --scope machine`
+Open a terminal as admin and use this command 
+```
+winget install -e --id Microsoft.PowerShell --scope machine
+```
 
 `--scope machine` tells winget to install Powershell for all users.
 
