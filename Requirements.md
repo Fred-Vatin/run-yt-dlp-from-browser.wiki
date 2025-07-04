@@ -166,7 +166,7 @@ Install and run as administrator. Unfold user path and check if path to `yt-dlp`
 
 ![image](https://github.com/user-attachments/assets/8bb6c940-43ab-476a-93bd-be05349eca31)
 
-If not, add them. Right click on path and select `add value`. After you checked those path exists in your file explorer and contain `.exe`, add them one by one:
+If not, add them. Right click on path and select `add value`. After you checked those paths exist in your file explorer and contain the `.exe`, add them one by one:
 
 ```
 %localappdata%\Microsoft\WinGet\Packages\Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe\ffmpeg-7.1.1-full_build\bin
