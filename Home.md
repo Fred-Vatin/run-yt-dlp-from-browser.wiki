@@ -1,16 +1,18 @@
-## Concept
+## [Concept](https://github.com/Fred-Vatin/run-yt-dlp-from-browser/wiki/Concept)
 
 - [How it works ?](https://github.com/Fred-Vatin/run-yt-dlp-from-browser/wiki/Concept)
 
-## Requirement
+## [Requirement](https://github.com/Fred-Vatin/run-yt-dlp-from-browser/wiki/Requirements)
 
-- (Optional but recommended) Install a Nerd Font
-- Using **Windows Terminal**
-- (Optional but recommended) Install **UniGetUI**
-- Install **Powershell 7**
-   - Setup **Terminal** to use **Powershell 7**
-- Allow Powershell **scripts** to run
-- Install `yt-dlp` command on your OS globally
+If you already have `yt-dlp`, `ffmpeg` and `pwsh` installed in your path and you know those commands work on your system, you can skip this section.
+
+- [(Optional but recommended) Install a Nerd Font](https://github.com/Fred-Vatin/run-yt-dlp-from-browser/wiki/Requirements#optional-but-recommended-install-a-nerd-font)
+- [Using **Windows Terminal**](https://github.com/Fred-Vatin/run-yt-dlp-from-browser/wiki/Requirements#using-windows-terminal)
+- [(Optional but recommended) Install **UniGetUI**](https://github.com/Fred-Vatin/run-yt-dlp-from-browser/wiki/Requirements#optional-but-recommended-install-unigetui)
+- [Install **Powershell 7**](https://github.com/Fred-Vatin/run-yt-dlp-from-browser/wiki/Requirements#install-powershell-7)
+   - [Setup **Terminal** to use **Powershell 7**](https://github.com/Fred-Vatin/run-yt-dlp-from-browser/wiki/Requirements#setup-terminal-to-use-powershell-7)
+- [Allow Powershell **scripts** to run](https://github.com/Fred-Vatin/run-yt-dlp-from-browser/wiki/Requirements#allow-powershell-scripts-to-run)
+- [Install `yt-dlp` command on your OS globally](https://github.com/Fred-Vatin/run-yt-dlp-from-browser/wiki/Requirements#install-yt-dlp-and-its-dependencies-on-your-os-globally)
    - (optional) install **YDL-UI**
 - Install **Tampermonkey** on your browser
 
