@@ -20,10 +20,10 @@ If you already have `yt-dlp`, `ffmpeg` and `pwsh` installed in your path and you
 
 ---
 
-## How to install ?
+## [How to install ?](https://github.com/Fred-Vatin/run-yt-dlp-from-browser/wiki/How-to-install%E2%80%AF%3F)
 
-- Install command handler script
-- Install userscript
+- [Install command handler script](https://github.com/Fred-Vatin/run-yt-dlp-from-browser/wiki/How-to-install%E2%80%AF%3F#install-command-handler-script)
+- [Install userscript](https://github.com/Fred-Vatin/run-yt-dlp-from-browser/wiki/How-to-install%E2%80%AF%3F#install-userscript)
 
 ---
 
