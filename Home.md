@@ -16,7 +16,7 @@ If you already have `yt-dlp`, `ffmpeg` and `pwsh` installed in your path and you
 - [Allow Powershell **scripts** to run](https://github.com/Fred-Vatin/run-yt-dlp-from-browser/wiki/Requirements#allow-powershell-scripts-to-run)
 - [Install `yt-dlp` command on your OS globally](https://github.com/Fred-Vatin/run-yt-dlp-from-browser/wiki/Requirements#install-yt-dlp-and-its-dependencies-on-your-os-globally)
    - [(optional) install **YDL-UI**](https://github.com/Fred-Vatin/run-yt-dlp-from-browser/wiki/Requirements#optional-install-ydl-ui)
-- Install **Tampermonkey** on your browser
+- [Install **Tampermonkey** on your browser](https://github.com/Fred-Vatin/run-yt-dlp-from-browser/wiki/Requirements#install-tampermonkey-on-your-browser)
 
 ---
 
