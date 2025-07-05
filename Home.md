@@ -4,7 +4,7 @@
 
 ---
 
-## [Requirement](https://github.com/Fred-Vatin/run-yt-dlp-from-browser/wiki/Requirements)
+## [Prerequisites](https://github.com/Fred-Vatin/run-yt-dlp-from-browser/wiki/Prerequisites)
 
 If you already have `yt-dlp`, `ffmpeg` and `pwsh` installed in your path and you know those commands work on your system, and you have Tampermonkey extension or equivalent already installed on your browser, you can skip this section.
 
