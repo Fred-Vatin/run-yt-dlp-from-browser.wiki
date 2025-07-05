@@ -194,4 +194,8 @@ My scripts can use it. Sometimes it can help to easily tweak the format you want
 
 Download [YDL-UI](https://github.com/Maxstupo/ydl-ui/releases) and put in a location where it won’t move. Then edit the `UI_Path` value in the `yt-download.ps1` script.
 
+---
 
+## Install **Tampermonkey** on your browser
+
+Just go at [https://www.tampermonkey.net](https://www.tampermonkey.net/) and install the first one.
