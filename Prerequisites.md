@@ -188,11 +188,18 @@ Sign out/sign in again in Windows and [check again](https://github.com/Fred-Vati
 
 YDL-UI provides a simplified way to download videos using "yt-dl", without the hassle of using the command-line. This is achieved by dynamically generating youtube-dl argument queries that can be run with a click of a button. YDL-UI is packaged with a release of yt-dl and ffmpeg.
 
-My scripts can use it. Sometimes it can help to easily tweak the format you want to download. The downside is I don’t think it can use the yt-dl and ffmpeg installed globally on your system. It is a portable app and you must copy the `.exe` files in the bin folder.
+Download [YDL-UI](https://github.com/Maxstupo/ydl-ui/releases) and put in a location where it won’t move. Then edit the `UI_Path` value in the `yt-download.ps1` script.
+
+My scripts can use this app. Sometimes it can help to easily tweak the format you want to download. The downside is, as I write those lines, it can not use the yt-dl and ffmpeg installed globally on your system by default. It is a portable app and already provides `.exe` files in the bin folder. But they are outdated. 
 
 ![image](https://github.com/user-attachments/assets/46b20945-e3aa-496b-b293-7bb2a1fed22b)
 
-Download [YDL-UI](https://github.com/Maxstupo/ydl-ui/releases) and put in a location where it won’t move. Then edit the `UI_Path` value in the `yt-download.ps1` script.
+So you can simply delete the bin folder content and open the settings to set the absolute paths to the `.exe` installed by winget.
+
+ffmpeg: `%LocalAppData%\Microsoft\WinGet\Packages\Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe\ffmpeg-7.1.1-full_build\bin\ffmpeg.exe`
+yt-dlp: `%LocalAppData%\Microsoft\WinGet\Packages\yt-dlp.yt-dlp_Microsoft.Winget.Source_8wekyb3d8bbwe\yt-dlp.exe`
+
+Update the ffmpeg path because it changes when it is updated.
 
 ---
 
