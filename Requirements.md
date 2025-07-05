@@ -181,3 +181,17 @@ Don’t forget to save:
 ![image](https://github.com/user-attachments/assets/489af302-cc6a-4ed0-a371-2f1daf2cecb5)
 
 Sign out/sign in again in Windows and [check again](https://github.com/Fred-Vatin/run-yt-dlp-from-browser/wiki/Requirements#check-yt-dlp-installation) if it works.
+
+---
+
+## (optional) install YDL-UI
+
+YDL-UI provides a simplified way to download videos using "yt-dl", without the hassle of using the command-line. This is achieved by dynamically generating youtube-dl argument queries that can be run with a click of a button. YDL-UI is packaged with a release of yt-dl and ffmpeg.
+
+My scripts can use it. Sometimes it can help to easily tweak the format you want to download. The downside is I don’t think it can use the yt-dl and ffmpeg installed globally on your system. It is a portable app and you must copy the `.exe` files in the bin folder.
+
+![image](https://github.com/user-attachments/assets/46b20945-e3aa-496b-b293-7bb2a1fed22b)
+
+Download [YDL-UI](https://github.com/Maxstupo/ydl-ui/releases) and put in a location where it won’t move. Then edit the `UI_Path` value in the `yt-download.ps1` script.
+
+
