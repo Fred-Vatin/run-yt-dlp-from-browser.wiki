@@ -1,4 +1,4 @@
-# Summary for this application
+# Summary
 
 When the command handler script is installed (_yt-download.ps1_), it adds a new URL protocol handler `ytdl:` on the OS. The first time a URL using this protocol is opened on your browser, your OS notifies you there is a handler on your OS to open this URL. The job of the userscript installed in your browser is to create and open this URL with parameters in your browser that then opens the protocol handler on your OS that processes this URL and its parameters. All of this happens in one click.
 
