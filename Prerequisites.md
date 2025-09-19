@@ -36,7 +36,7 @@ Use one of these install methods.
 
 Search for `Microsoft.PowerShell`.
 
-<img width="1210" height="500" alt="image" src="https://github.com/user-attachments/assets/57f56fa9-3359-4dbb-89bf-a11316887429" />
+![image](https://github.com/user-attachments/assets/57f56fa9-3359-4dbb-89bf-a11316887429)
 
 Install the **winget** version. Be sure to select the one whose ID is `Microsoft.Powershell` and version > 7.
 
@@ -60,26 +60,26 @@ Open the settings.
 ![image](https://github.com/user-attachments/assets/f2b06621-698d-4262-bd9c-1d9e2577578e)
 
 First, set up the default profile appearance using _FiraCode Nerd Font_.
-![image](https://github.com/user-attachments/assets/04dc948c-42af-436c-8a29-c11618adb26a)
+![image](https://github.com/user-attachments/assets/14644773-3ede-4d16-91ff-6087f8ee118c)
 ![image](https://github.com/user-attachments/assets/d1b366fb-acc2-4f5a-bf15-1a09b0d27d83)
 
-This can be useful but if you find it is too intrusive, change it to `Close only when process exists successfully`
-![image](https://github.com/user-attachments/assets/17a33c95-b4e4-40e0-905b-eccb4645655f)
+Check if a `PowerShell 7` profile already exists. If not, add a new profile
 
-Add a new profile
 ![image](https://github.com/user-attachments/assets/c7698a22-332c-4237-a537-7356f7556bab)
 
 Set it up like this
-![image](https://github.com/user-attachments/assets/dbfe02c3-7c4b-41a0-b890-4b97f13fc621)
+
+![image](https://github.com/user-attachments/assets/414baf1c-3069-41bd-97ed-a7f1ae2146aa)
 
 - Name: `Powershell 7` (or `pwsh` if you prefer)
-- Command line: `pwsh`
+- Command line: `"C:\Program Files\PowerShell\7\pwsh.exe"`
 - Icon: `ms-appx:///ProfileIcons/pwsh.png`
 
 Duplicate this profile and name it: `Powershell 7 [admin]`. Check the `Run this profile as administrator`.
 
 (optional) Set it as the default at startup
-![image](https://github.com/user-attachments/assets/83da8062-3150-480c-a626-150bced09ddf)
+<img alt="image" src="https://github.com/user-attachments/assets/bf060f77-79b6-49e7-8c54-796416f20006" />
+
 
 Windows Terminal should have added some other profiles. Select the one named `Command prompt` or `CMD`. Set it up like this:
 ![image](https://github.com/user-attachments/assets/ab55131a-861e-4c46-906d-a7217e324c87)
@@ -91,7 +91,13 @@ Windows Terminal should have added some other profiles. Select the one named `Co
 Open your terminal. It should open a tab with your pwsh profile by default. If not, open a new tab with the pwsh profile.
 ![image](https://github.com/user-attachments/assets/a728a2bc-2054-4f18-a4e4-1445a8eb9e89)
 
-Run the command `Get-ExecutionPolicy -Scope LocalMachine`. If the output is not `RemoteSigned` then run this command:
+Run the command:
+```pwsh
+Get-ExecutionPolicy -Scope LocalMachine
+```
+
+If the output is not `RemoteSigned` then run this command:
+
 ```pwsh
 Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope LocalMachine
 ```
@@ -104,24 +110,24 @@ If later, you still have problem to run `.ps1` script, re-run those commands cha
 
 Use one of these methods.
 
-#### Using **UniGetUI**
+#### Method 1: **UniGetUI**
 
-First, you also need to install `ffmpeg`. FFmpeg is required by `yt-dlp` to handle **audio and video post-processing**, such as merging separate audio/video streams, converting formats, or embedding metadata. It acts as a powerful backend for these essential tasks after the initial download. Be sure to install the winget version:
+First, you also need to install `ffmpeg` using the package ID `yt-dlp.FFmpeg`. FFmpeg is required by `yt-dlp` to handle **audio and video post-processing**, such as merging separate audio/video streams, converting formats, or embedding metadata. It acts as a powerful backend for these essential tasks after the initial download. Be sure to install the winget version:
 
-![image](https://github.com/user-attachments/assets/d0b48e51-495b-4859-9686-6656cffcb02c)
+<img alt="image" src="https://github.com/user-attachments/assets/953b7eae-fdef-4124-8aaf-a835f1349830" />
 
-Then install `yt-dlp`
+Then install `yt-dlp` whose package ID is `yt-dlp.yt-dlp`.
 
 ![image](https://github.com/user-attachments/assets/221156fb-5b10-410e-a3aa-e15d7a506517)
 
-#### Using **Winget**
+#### Method 2: **Winget**
 
 Run those commands successively in your terminal (**DO NOT RUN IT as administrator**), using pwsh profile.
-```
-winget.exe install --id "Gyan.FFmpeg" --exact --source winget --accept-source-agreements --disable-interactivity --silent  --accept-package-agreements --force
+```pwsh
+winget.exe install --id "yt-dlp.FFmpeg" --exact --source winget --accept-source-agreements --disable-interactivity --silent  --accept-package-agreements --force
 ```
 
-```
+```pwsh
 winget.exe install --id "yt-dlp.yt-dlp" --exact --source winget --accept-source-agreements --disable-interactivity --silent  --accept-package-agreements --force  
 ```
 
@@ -133,29 +139,29 @@ Before anything, sign out from Windows and sign in to be sure to reload all syst
 
 If your terminal was opened, open a new tab with your pwsh profile and run those commands successively:
 
-```
+```pwsh
 yt-dlp --update
 ```
 
 It should output something like
 ```
-Latest version: stable@2025.06.30 from yt-dlp/yt-dlp
-yt-dlp is up to date (stable@2025.06.30 from yt-dlp/yt-dlp)
+Latest version: stable@2025.09.05 from yt-dlp/yt-dlp
+yt-dlp is up to date (stable@2025.09.05 from yt-dlp/yt-dlp)
 ```
 or update to the last version.
 
-Run
-```
+Then run
+```pwsh
 ffmpeg -version
 ```
 
 If those commands returns an error like `yt-dlp` or `ffmpeg` is not known as a command, then open your file explorer paste `%LocalAppData%\Microsoft\WinGet\Packages` in the address bar and press Enter. You should check the folder names.
 
-![image](https://github.com/user-attachments/assets/1224ab19-8e70-4ad5-9e79-1f9325f03bfa)
+<img width="848" height="233" alt="image" src="https://github.com/user-attachments/assets/37c83c6d-9182-4da9-94be-b62f9c67ea60" />
 
-If there is no `yt-dlp` and `ffmpeg`, then install failed. Try to install again using winget method above and check if there are errors returned in the terminal during install.
+If there is no folder begining with `yt-dlp.FFmpeg` and `yt-dlp.yt-dlp`, then install failed. Try to install again using winget method above and check if there are errors returned in the terminal during install.
 
-If the folders exist and contain the expected `.exe` files, then the problem is there were not added to the user path.
+If the folders exist and contain the expected `.exe` files, then the problem is there were not added to the user path. See below.
 
 #### Check path
 
@@ -165,12 +171,12 @@ Download **[Rapid Environment Editor](https://www.rapidee.com/en/download)** _zi
 
 Install and run as administrator. Unfold user path and check if path to `yt-dlp` and `ffmpeg` exist.
 
-![image](https://github.com/user-attachments/assets/8bb6c940-43ab-476a-93bd-be05349eca31)
+<img alt="image" src="https://github.com/user-attachments/assets/5ce31ab2-91a4-49d5-b665-66f77906cb3b" />
 
 If not, add them. Right click on path and select `add value`. After you checked those paths exist in your file explorer and contain the `.exe`, add them one by one:
 
 ```
-%localappdata%\Microsoft\WinGet\Packages\Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe\ffmpeg-7.1.1-full_build\bin
+%localappdata%\Microsoft\WinGet\Packages\yt-dlp.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe\ffmpeg-N-120858-gae448e00af-win64-gpl\bin
 ```
 
 ```
