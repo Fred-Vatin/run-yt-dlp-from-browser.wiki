@@ -1,9 +1,14 @@
+> [!TIP]
+> If you need clarification for a step or have a question, ask your favorite AI or open a [discussion](https://github.com/Fred-Vatin/run-yt-dlp-from-browser/discussions).
+
+---
+
 ## [Concept (How it works ?)](https://github.com/Fred-Vatin/run-yt-dlp-from-browser/wiki/Concept)
 
 ---
 
-<details>
-<summary>Prerequisites</summary>
+## [Prerequisites](https://github.com/Fred-Vatin/run-yt-dlp-from-browser/wiki/Prerequisites)
+
 - [(Optional but recommended) Install a Nerd Font](https://github.com/Fred-Vatin/run-yt-dlp-from-browser/wiki/Prerequisites#optional-but-recommended-install-a-nerd-font)
 - [Using **Windows Terminal**](https://github.com/Fred-Vatin/run-yt-dlp-from-browser/wiki/Prerequisites#using-windows-terminal)
 - [(Optional but recommended) Install **UniGetUI**](https://github.com/Fred-Vatin/run-yt-dlp-from-browser/wiki/Prerequisites#optional-but-recommended-install-unigetui)
@@ -13,7 +18,6 @@
 - [Install `yt-dlp` command on your OS globally](https://github.com/Fred-Vatin/run-yt-dlp-from-browser/wiki/Prerequisites#install-yt-dlp-and-its-dependencies-on-your-os-globally)
    - [(optional) install **YDL-UI**](https://github.com/Fred-Vatin/run-yt-dlp-from-browser/wiki/Prerequisites#optional-install-ydl-ui)
 - [Install **Tampermonkey** on your browser](https://github.com/Fred-Vatin/run-yt-dlp-from-browser/wiki/Prerequisites#install-tampermonkey-on-your-browser)
-</details>
 
 ---
 
@@ -39,3 +43,7 @@
 ## Make your own command handler
 
 - How to fork this repo ?
+
+---
+
+Trouble shooting
