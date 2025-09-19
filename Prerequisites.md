@@ -32,7 +32,7 @@ So while you are in the **Microsoft Store**, install **[UniGetUI](https://apps.m
 
 Use one of these install methods.
 
-#### Using **UniGetUI**
+#### Method 1: **UniGetUI**
 
 Search for `Microsoft.PowerShell`.
 
@@ -40,7 +40,7 @@ Search for `Microsoft.PowerShell`.
 
 Install the **winget** version. Be sure to select the one whose ID is `Microsoft.Powershell` and version > 7.
 
-#### Using Winget
+#### Method 1: Winget
 
 Open a terminal **as administrator** and use this command 
 ```pwsh
