@@ -30,10 +30,15 @@ If you already have `yt-dlp`, `ffmpeg` and `pwsh` installed in your path and you
 
 ---
 
-## How to setup and use ?
+## [How to setup and use ?](https://github.com/Fred-Vatin/run-yt-dlp-from-browser/wiki/How-to-setup-and-use%E2%80%AF%3F)
 
-- Setup command handler script
-- Setup userscript
+- [Setup yt-download.ps1](https://github.com/Fred-Vatin/run-yt-dlp-from-browser/wiki/How-to-setup-and-use%E2%80%AF%3F#setup-yt-downloadps1)
+- [How to run the script with parameters](https://github.com/Fred-Vatin/run-yt-dlp-from-browser/wiki/How-to-setup-and-use%E2%80%AF%3F#how-to-run-the-script-with-parameters)
+- [Command line parameters](https://github.com/Fred-Vatin/run-yt-dlp-from-browser/wiki/How-to-setup-and-use%E2%80%AF%3F#command-line-parameters)
+- [Setup userscript](https://github.com/Fred-Vatin/run-yt-dlp-from-browser/wiki/How-to-setup-and-use%E2%80%AF%3F#setup-userscript)
+- [How to download from your browser](https://github.com/Fred-Vatin/run-yt-dlp-from-browser/wiki/How-to-setup-and-use%E2%80%AF%3F#how-to-download-from-your-browser)
+  - [Youtube and Youtube Music](https://github.com/Fred-Vatin/run-yt-dlp-from-browser/wiki/How-to-setup-and-use%E2%80%AF%3F#youtube-and-youtube-music)
+  - [Other sites or other formats](https://github.com/Fred-Vatin/run-yt-dlp-from-browser/wiki/How-to-setup-and-use%E2%80%AF%3F#other-sites-or-other-formats)
 
 ---
 
