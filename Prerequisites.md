@@ -36,10 +36,9 @@ Use one of these install methods.
 
 Search for `Microsoft.PowerShell`.
 
-![image](https://github.com/user-attachments/assets/ad8d1f88-9556-4ad2-9b98-13376bf33563)
+<img width="1210" height="667" alt="image" src="https://github.com/user-attachments/assets/57f56fa9-3359-4dbb-89bf-a11316887429" />
 
-Install the **winget** version as administrator. Be sure to select the one whose ID is `Microsoft.Powershell`.
-![image](https://github.com/user-attachments/assets/f8ffb2c8-142f-4def-8e8e-14d038aaf12e)
+Install the **winget** version. Be sure to select the one whose ID is `Microsoft.Powershell` and version > 7.
 
 #### Using Winget
 
