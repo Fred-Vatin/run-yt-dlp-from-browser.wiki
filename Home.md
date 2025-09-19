@@ -42,10 +42,8 @@ If you already have `yt-dlp`, `ffmpeg` and `pwsh` installed in your path and you
 
 ---
 
-## Make your own command handler
-
-- How to fork this repo ?
+## [Make your own command handler](https://github.com/Fred-Vatin/run-yt-dlp-from-browser/wiki/Make-your-own-command-handler)
 
 ---
 
-Trouble shooting
+## [Trouble shooting](https://github.com/Fred-Vatin/run-yt-dlp-from-browser/wiki/Trouble-shooting)
