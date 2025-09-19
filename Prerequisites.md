@@ -203,7 +203,7 @@ My scripts can use this app. Sometimes it can help to easily tweak the format yo
 
 So you can simply delete the bin folder content and open the settings to set the absolute paths to the `.exe` installed by winget.
 
-- ffmpeg: `%LocalAppData%\Microsoft\WinGet\Packages\Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe\ffmpeg-7.1.1-full_build\bin\ffmpeg.exe`
+- ffmpeg: `%localappdata%\Microsoft\WinGet\Packages\yt-dlp.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe\ffmpeg-N-120858-gae448e00af-win64-gpl\bin\ffmpeg.exe`
 - yt-dlp: `%LocalAppData%\Microsoft\WinGet\Packages\yt-dlp.yt-dlp_Microsoft.Winget.Source_8wekyb3d8bbwe\yt-dlp.exe`
 
 Update the ffmpeg path because it changes when it is updated.
