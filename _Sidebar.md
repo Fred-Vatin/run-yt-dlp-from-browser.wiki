@@ -35,6 +35,10 @@
 
 ---
 
+[How to export cookies](https://github.com/Fred-Vatin/run-yt-dlp-from-browser/wiki/Export-cookies-to-use-in-yt‐dlp)
+
+---
+
 ## [Make your own command handler](https://github.com/Fred-Vatin/run-yt-dlp-from-browser/wiki/Make-your-own-command-handler)
 
 ---
