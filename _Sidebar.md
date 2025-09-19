@@ -1,8 +1,3 @@
-> [!TIP]
-> If you need clarification for a step or have a question, ask your favorite AI or open a [discussion](https://github.com/Fred-Vatin/run-yt-dlp-from-browser/discussions).
-
----
-
 ## [Concept (How it works ?)](https://github.com/Fred-Vatin/run-yt-dlp-from-browser/wiki/Concept)
 
 ---
@@ -40,10 +35,8 @@
 
 ---
 
-## Make your own command handler
-
-- How to fork this repo ?
+## [Make your own command handler](https://github.com/Fred-Vatin/run-yt-dlp-from-browser/wiki/Make-your-own-command-handler)
 
 ---
 
-Trouble shooting
+## [Trouble shooting](https://github.com/Fred-Vatin/run-yt-dlp-from-browser/wiki/Trouble-shooting)
