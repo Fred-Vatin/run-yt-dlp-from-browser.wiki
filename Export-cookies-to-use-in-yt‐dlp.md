@@ -19,7 +19,7 @@ Since this is a text file, you can edit it and remove the cookies you don’t ne
 > [!CAUTION]
 > This file should not be accessible to anyone. Save it to a location like your documents or OneDrive because only you or admin can read their content.
 >
-> If this file is stolen, it can be used to connect to your accounts.
+> If this file is stolen, it can be used to log in to your accounts.
 >
 > This is why you should enable 2FA authentication for the sites the `cookies.txt` contains.
 >
