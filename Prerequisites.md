@@ -53,7 +53,7 @@ winget install --id "Microsoft.PowerShell" --exact --scope machine --source wing
 
 ## Setup **Terminal** to use **Powershell 7**
 
-After you install Pwsh 7, reboot if you’re asked to. Then open **Window Terminal**. You need to add a profile for Pwsh.
+After you installed Pwsh 7, reboot if you’re asked to. Then open **Windows Terminal**. You need to add a profile for Pwsh if it doesn’t exist yet.
 
 Open the settings.
 
