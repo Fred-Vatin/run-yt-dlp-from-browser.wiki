@@ -13,4 +13,11 @@ Click on the filter button to toggle the current domain filter or to get all the
 Click on the 3 dots button to open the menu and exports the cookies in netscape format.
 
 Save the file to a secure location and edit the `yt-download.ps1` script to set the cookie path.
- 
+
+Since this is a text file, you can edit it and remove the cookies you don’t need. It is strongly recommended to only keep the minimum required cookies.
+
+> [!CAUTION]
+> This file should not be accessible to anyone. Save it to a location like your documents or OneDrive because only you or admin can read their content.
+> If this file is stolen, it can be used to connect to your accounts.
+> This is why you should enable 2FA authentication for the sites the `cookies.txt` contains.
+> This is why you should remove all non relevant websites the `cookies.txt` contains.
