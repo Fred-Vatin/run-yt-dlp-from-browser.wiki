@@ -66,3 +66,5 @@ On the other sites, there is no button but a menu when you click on the tampermo
 <img alt="image" src="https://github.com/user-attachments/assets/bed1fa17-9624-4fe1-9321-4745063a38ce" />
 
 Click on any menu entry to download the desired format. While the menu is open, you can also press the key corresponding to the underlined letters.
+
+The `List formats` will display in the terminal all information about the available streams yt-dlp detect. It is useful to debug or edit the command line with custom parameters.
