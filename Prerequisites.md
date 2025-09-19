@@ -187,7 +187,7 @@ Don’t forget to save:
 
 ![image](https://github.com/user-attachments/assets/489af302-cc6a-4ed0-a371-2f1daf2cecb5)
 
-Sign out/sign in again in Windows and [check again](https://github.com/Fred-Vatin/run-yt-dlp-from-browser/wiki/Requirements#check-yt-dlp-installation) if it works.
+Sign out/sign in again in Windows and [check again](https://github.com/Fred-Vatin/run-yt-dlp-from-browser/wiki/Prerequisites#check-yt-dlp-installation) if it works.
 
 ---
 
