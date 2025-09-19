@@ -6,7 +6,7 @@ You can safely change those variables values:
 
 - `DownloadFolderName` is the folder name for the downloaded files. This folder will be created if needed in your default downloads folder.
 - `UI_Path` is the path to `YDL-UI.exe` if you want to use it.
-- `myCookies` is the path to a saved `cookies.txt`. It can be required if you need to download from instragram, 𝕏 or any video requiring an account to be logged in. Check [how to export cookies]().
+- `myCookies` is the path to a saved `cookies.txt`. It can be required if you need to download from instragram, 𝕏 or any video requiring an account to be logged in. Check [how to export cookies](https://github.com/Fred-Vatin/run-yt-dlp-from-browser/wiki/Export-cookies-to-use-in-yt‐dlp).
 
 ## How to run the script with parameters
 
