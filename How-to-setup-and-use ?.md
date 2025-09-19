@@ -53,7 +53,7 @@ If you need to add more, open Tampermonkey dashboard and edit `yt-dlp`. At the t
 
 ### Youtube and Youtube Music
 
-On those sites, when you watch a video, there will be a new button added at the top.
+On those sites, when you watch a video or listen a music piece, there will be a new button added at the top.
 
 <img alt="image" src="https://github.com/user-attachments/assets/905a403c-ecbc-4521-bafb-ea58c22710b7" />
 
