@@ -2,9 +2,6 @@
 
 When the command handler script (_yt-download.ps1_) is installed, a new URL protocol handler, `ytdl:`, is added to the OS. The first time you open a URL using this protocol in your browser, your OS will notify you that there is a handler to open this URL. The job of the user script installed in your browser is to create and open the URL with parameters, which then opens the protocol handler on your OS that processes the URL and its parameters. All of this happens with a single click.
 
-*** Translated with www.DeepL.com/Translator (free version) ***
-
-
 In our case, a `ytdl:` protocol runs a Powershell script to parse the passed URL parameters then runs the appropriate `yt-dlp` command to download content.
 
 # Details (for nerds)
