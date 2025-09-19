@@ -36,7 +36,7 @@ Use one of these install methods.
 
 Search for `Microsoft.PowerShell`.
 
-<img width="1210" height="667" alt="image" src="https://github.com/user-attachments/assets/57f56fa9-3359-4dbb-89bf-a11316887429" />
+<img width="1210" height="500" alt="image" src="https://github.com/user-attachments/assets/57f56fa9-3359-4dbb-89bf-a11316887429" />
 
 Install the **winget** version. Be sure to select the one whose ID is `Microsoft.Powershell` and version > 7.
 
