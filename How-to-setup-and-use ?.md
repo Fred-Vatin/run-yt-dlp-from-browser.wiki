@@ -44,7 +44,7 @@ There is nothing to setup unless you want it to handle additional websites. Curr
 - rutube
 - canalplus
 
-If you need to add more, open Tampermonkey dashboard and edit `yt-dlp`. At the top, add a line like:
+If you need to add more, open Tampermonkey dashboard and edit `yt-dlp`. At the top, add a line among the existing ones like:
 ```js
 // @match        *://*website-to-add.com/*
 ```
