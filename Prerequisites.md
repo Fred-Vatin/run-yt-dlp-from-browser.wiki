@@ -43,7 +43,7 @@ Install the **winget** version. Be sure to select the one whose ID is `Microsoft
 #### Using Winget
 
 Open a terminal **as administrator** and use this command 
-```
+```pwsh
 winget install --id "Microsoft.PowerShell" --exact --scope machine --source winget --accept-source-agreements --disable-interactivity --silent
 ```
 
@@ -92,7 +92,7 @@ Open your terminal. It should open a tab with your pwsh profile by default. If n
 ![image](https://github.com/user-attachments/assets/a728a2bc-2054-4f18-a4e4-1445a8eb9e89)
 
 Run the command `Get-ExecutionPolicy -Scope LocalMachine`. If the output is not `RemoteSigned` then run this command:
-```
+```pwsh
 Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope LocalMachine
 ```
 
