@@ -34,6 +34,8 @@ Use one of these install methods.
 
 #### Using **UniGetUI**
 
+Search for `Microsoft.PowerShell`.
+
 ![image](https://github.com/user-attachments/assets/ad8d1f88-9556-4ad2-9b98-13376bf33563)
 
 Install the **winget** version as administrator. Be sure to select the one whose ID is `Microsoft.Powershell`.
