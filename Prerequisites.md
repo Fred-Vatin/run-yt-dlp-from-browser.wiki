@@ -40,7 +40,7 @@ Search for `Microsoft.PowerShell`.
 
 Install the **winget** version. Be sure to select the one whose ID is `Microsoft.Powershell` and version > 7.
 
-#### Method 1: Winget
+#### Method 2: Winget
 
 Open a terminal **as administrator** and use this command 
 ```pwsh
