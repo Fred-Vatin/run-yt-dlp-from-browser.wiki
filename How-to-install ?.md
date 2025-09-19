@@ -5,6 +5,9 @@
 - Move `yt-download.ps1` in a location where it will stay forever. Any folder in your documents or OneDrive.
 - Right-click on an empty space next to the `yt-download.ps1` file to open the context menu and click on `open in terminal`
 
+> [!NOTE]
+> Your default terminal profile at startup must be set to `Powsershell 7` for the previous and next command to work.
+
 <img width="400" height="328" alt="image" src="https://github.com/user-attachments/assets/2ab81060-8fb0-49eb-9951-37110b9a126f" />
 
 Run this command:
