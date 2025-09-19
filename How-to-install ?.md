@@ -31,3 +31,7 @@ To install the userscript in [Tampermonkey](https://www.tampermonkey.net/), clic
 1. _Ensure the [Tampermonkey](https://github.com/Fred-Vatin/run-yt-dlp-from-browser/wiki/Prerequisites#install-tampermonkey-on-your-browser) extension is installed in your browser._
 2. _Click the link above._
 3. _Tampermonkey will automatically detect the script and prompt you to install it. Click "Install" in the Tampermonkey window._
+
+---
+
+[NEXT](https://github.com/Fred-Vatin/run-yt-dlp-from-browser/wiki/How-to-setup-and-use%E2%80%AF%3F)
