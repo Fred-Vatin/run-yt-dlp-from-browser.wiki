@@ -1,0 +1,41 @@
+## [Concept (How it works ?)](https://github.com/Fred-Vatin/run-yt-dlp-from-browser/wiki/Concept)
+
+---
+
+<details>
+<summary>Prerequisites</summary>
+- [(Optional but recommended) Install a Nerd Font](https://github.com/Fred-Vatin/run-yt-dlp-from-browser/wiki/Prerequisites#optional-but-recommended-install-a-nerd-font)
+- [Using **Windows Terminal**](https://github.com/Fred-Vatin/run-yt-dlp-from-browser/wiki/Prerequisites#using-windows-terminal)
+- [(Optional but recommended) Install **UniGetUI**](https://github.com/Fred-Vatin/run-yt-dlp-from-browser/wiki/Prerequisites#optional-but-recommended-install-unigetui)
+- [Install **Powershell 7**](https://github.com/Fred-Vatin/run-yt-dlp-from-browser/wiki/Prerequisites#install-powershell-7)
+   - [Setup **Terminal** to use **Powershell 7**](https://github.com/Fred-Vatin/run-yt-dlp-from-browser/wiki/Prerequisites#setup-terminal-to-use-powershell-7)
+- [Allow Powershell **scripts** to run](https://github.com/Fred-Vatin/run-yt-dlp-from-browser/wiki/Prerequisites#allow-powershell-scripts-to-run)
+- [Install `yt-dlp` command on your OS globally](https://github.com/Fred-Vatin/run-yt-dlp-from-browser/wiki/Prerequisites#install-yt-dlp-and-its-dependencies-on-your-os-globally)
+   - [(optional) install **YDL-UI**](https://github.com/Fred-Vatin/run-yt-dlp-from-browser/wiki/Prerequisites#optional-install-ydl-ui)
+- [Install **Tampermonkey** on your browser](https://github.com/Fred-Vatin/run-yt-dlp-from-browser/wiki/Prerequisites#install-tampermonkey-on-your-browser)
+</details>
+
+---
+
+## [How to install ?](https://github.com/Fred-Vatin/run-yt-dlp-from-browser/wiki/How-to-install%E2%80%AF%3F)
+
+- [Install command handler script](https://github.com/Fred-Vatin/run-yt-dlp-from-browser/wiki/How-to-install%E2%80%AF%3F#install-command-handler-script)
+- [Install userscript](https://github.com/Fred-Vatin/run-yt-dlp-from-browser/wiki/How-to-install%E2%80%AF%3F#install-userscript)
+
+---
+
+## [How to setup and use ?](https://github.com/Fred-Vatin/run-yt-dlp-from-browser/wiki/How-to-setup-and-use%E2%80%AF%3F)
+
+- [Setup yt-download.ps1](https://github.com/Fred-Vatin/run-yt-dlp-from-browser/wiki/How-to-setup-and-use%E2%80%AF%3F#setup-yt-downloadps1)
+- [How to run the script with parameters](https://github.com/Fred-Vatin/run-yt-dlp-from-browser/wiki/How-to-setup-and-use%E2%80%AF%3F#how-to-run-the-script-with-parameters)
+- [Command line parameters](https://github.com/Fred-Vatin/run-yt-dlp-from-browser/wiki/How-to-setup-and-use%E2%80%AF%3F#command-line-parameters)
+- [Setup userscript](https://github.com/Fred-Vatin/run-yt-dlp-from-browser/wiki/How-to-setup-and-use%E2%80%AF%3F#setup-userscript)
+- [How to download from your browser](https://github.com/Fred-Vatin/run-yt-dlp-from-browser/wiki/How-to-setup-and-use%E2%80%AF%3F#how-to-download-from-your-browser)
+  - [Youtube and Youtube Music](https://github.com/Fred-Vatin/run-yt-dlp-from-browser/wiki/How-to-setup-and-use%E2%80%AF%3F#youtube-and-youtube-music)
+  - [Other sites or other formats](https://github.com/Fred-Vatin/run-yt-dlp-from-browser/wiki/How-to-setup-and-use%E2%80%AF%3F#other-sites-or-other-formats)
+
+---
+
+## Make your own command handler
+
+- How to fork this repo ?
