@@ -212,4 +212,4 @@ Update the ffmpeg path because it changes when it is updated.
 
 ## Install **Tampermonkey** on your browser
 
-Just go to [https://www.tampermonkey.net](https://www.tampermonkey.net/) and install the first one.
+Just go to [https://www.tampermonkey.net](https://www.tampermonkey.net/) and install the first one clicking the button `Get from store`.
