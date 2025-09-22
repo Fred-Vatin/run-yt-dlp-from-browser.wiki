@@ -17,9 +17,9 @@ Replace `chrome` with your browser. Valid values:
 
 If for some reason, `yt-dlp` can not find your cookies, try the extensions they suggest in their FAQ.
 
-For firefox, [cookies.txt](https://addons.mozilla.org/en-US/firefox/addon/cookies-txt/) works. To save for one domain, I recommend using the `Current container and site`. Less buggy. Do it for all domain you need cookies, then create a `cookies.txt` and concatenate (copy/paste) the individual cookies.
+For **firefox**, [cookies.txt](https://addons.mozilla.org/en-US/firefox/addon/cookies-txt/) works. To save for one domain, I recommend using the `Current container and site`. Less buggy. Do it for all domain you need cookies, then create a `cookies.txt` and concatenate (copy/paste) the individual cookies.
 
-For chromium/edge browsers, use [Get cookies.txt LOCALLY](https://chromewebstore.google.com/detail/get-cookiestxt-locally/cclelndahbckbenkjhflpdbgdldlbecc).
+For **chromium/edge** browsers, use [Get cookies.txt LOCALLY](https://chromewebstore.google.com/detail/get-cookiestxt-locally/cclelndahbckbenkjhflpdbgdldlbecc).
 
 # SECURITY
 
