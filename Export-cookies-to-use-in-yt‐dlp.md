@@ -1,3 +1,5 @@
+# EXPORTING
+
 Read this [section](https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp) from the yt-dlp FAQ.
 
 Basically, the simplest way it to open a terminal from where you want to save the cookies and run:
@@ -13,7 +15,9 @@ Replace `chrome` with your browser. Valid values:
 - vivaldi
 - etc.
 
-Check this [FAQ](https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp). The yt-dlp team suggest other extensions that should work.
+If for some reason, `yt-dlp` can not find your cookies, try the extensions they suggest in their FAQ.
+
+# SECURITY
 
 Save your `cookies.txt` file to a secure location and edit the `yt-download.ps1` script to set the cookie path. *(about line 41)*
 
