@@ -2,7 +2,7 @@
 
 Read this [section](https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp) from the yt-dlp FAQ.
 
-Basically, the simplest way it to open a terminal from where you want to save the cookies and run:
+Basically, the simplest way is it to open a terminal from where you want to save the cookies and run:
 
 ```pwsh
 yt-dlp --cookies-from-browser chrome --cookies cookies.txt
