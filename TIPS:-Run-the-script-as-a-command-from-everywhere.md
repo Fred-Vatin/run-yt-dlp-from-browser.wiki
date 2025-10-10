@@ -46,4 +46,4 @@ yt -url "https://some-url"
 
 ---
 
-[NEXT](https://github.com/Fred-Vatin/smart-random-wallpaper/wiki/About-%22DayNightChecker.ps1%22)
+[NEXT](https://github.com/Fred-Vatin/run-yt-dlp-from-browser/wiki/Export-cookies-to-use-in-yt‐dlp)
