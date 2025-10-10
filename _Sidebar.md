@@ -32,6 +32,7 @@
 - [How to download from your browser](https://github.com/Fred-Vatin/run-yt-dlp-from-browser/wiki/How-to-setup-and-use%E2%80%AF%3F#how-to-download-from-your-browser)
   - [Youtube and Youtube Music](https://github.com/Fred-Vatin/run-yt-dlp-from-browser/wiki/How-to-setup-and-use%E2%80%AF%3F#youtube-and-youtube-music)
   - [Other sites or other formats](https://github.com/Fred-Vatin/run-yt-dlp-from-browser/wiki/How-to-setup-and-use%E2%80%AF%3F#other-sites-or-other-formats)
+- *[TIPS: Run the script as a command from everywhere](https://github.com/Fred-Vatin/run-yt-dlp-from-browser/wiki/TIPS:-Run-the-script-as-a-command-from-everywhere)*
 
 ---
 
