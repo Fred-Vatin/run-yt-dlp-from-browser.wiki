@@ -52,3 +52,5 @@ If you already have `yt-dlp`, `ffmpeg` and `pwsh` installed in your path and you
 ---
 
 ## [Trouble shooting](https://github.com/Fred-Vatin/run-yt-dlp-from-browser/wiki/Trouble-shooting)
+
+- [Firefox freezes](https://github.com/Fred-Vatin/run-yt-dlp-from-browser/wiki/Trouble-shooting#firefox-freeze-when-launching-ytdl-protocol)
