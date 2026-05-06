@@ -25,13 +25,11 @@
 
 ## [How to setup and use ?](https://github.com/Fred-Vatin/run-yt-dlp-from-browser/wiki/How-to-setup-and-use%E2%80%AF%3F)
 
-- [Setup yt-download.ps1](https://github.com/Fred-Vatin/run-yt-dlp-from-browser/wiki/How-to-setup-and-use%E2%80%AF%3F#setup-yt-downloadps1)
-- [How to run the script with parameters](https://github.com/Fred-Vatin/run-yt-dlp-from-browser/wiki/How-to-setup-and-use%E2%80%AF%3F#how-to-run-the-script-with-parameters)
-- [Command line parameters](https://github.com/Fred-Vatin/run-yt-dlp-from-browser/wiki/How-to-setup-and-use%E2%80%AF%3F#command-line-parameters)
-- [Setup userscript](https://github.com/Fred-Vatin/run-yt-dlp-from-browser/wiki/How-to-setup-and-use%E2%80%AF%3F#setup-userscript)
-- [How to download from your browser](https://github.com/Fred-Vatin/run-yt-dlp-from-browser/wiki/How-to-setup-and-use%E2%80%AF%3F#how-to-download-from-your-browser)
-  - [Youtube and Youtube Music](https://github.com/Fred-Vatin/run-yt-dlp-from-browser/wiki/How-to-setup-and-use%E2%80%AF%3F#youtube-and-youtube-music)
-  - [Other sites or other formats](https://github.com/Fred-Vatin/run-yt-dlp-from-browser/wiki/How-to-setup-and-use%E2%80%AF%3F#other-sites-or-other-formats)
+- [🛠️ Configuration: yt-download.ps1](https://github.com/Fred-Vatin/run-yt-dlp-from-browser/wiki/How-to-setup-and-use%E2%80%AF%3F#%EF%B8%8F-configuration-yt-downloadps1)
+- [🚀 Usage via Terminal](https://github.com/Fred-Vatin/run-yt-dlp-from-browser/wiki/How-to-setup-and-use%E2%80%AF%3F#-usage-via-terminal)
+   - [How to run the script](https://github.com/Fred-Vatin/run-yt-dlp-from-browser/wiki/How-to-setup-and-use%E2%80%AF%3F#how-to-run-the-script)
+   - [Command Line Parameters](https://github.com/Fred-Vatin/run-yt-dlp-from-browser/wiki/How-to-setup-and-use%E2%80%AF%3F#command-line-parameters)
+- [🌐 Browser Integration (Userscript)](https://github.com/Fred-Vatin/run-yt-dlp-from-browser/wiki/How-to-setup-and-use%E2%80%AF%3F#-browser-integration-userscript)
 - *[TIPS: Run the script as a command from everywhere](https://github.com/Fred-Vatin/run-yt-dlp-from-browser/wiki/TIPS:-Run-the-script-as-a-command-from-everywhere)*
 
 ---
