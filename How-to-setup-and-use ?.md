@@ -1,70 +1,65 @@
-## Setup `yt-download.ps1`
+## 🛠️ Configuration: `yt-download.ps1`
 
-Just edit the `yt-download.ps1` file with your favorite code editor or notepad.
+Open the `yt-download.ps1` file in your preferred code editor (e.g., VS Code, Notepad++) to customize your settings.
 
-You can safely change those variables values:
+### User Variables
 
-- `DownloadFolderName` is the folder name for the downloaded files. This folder will be created if needed in your default downloads folder.
-- `UI_Path` is the path to `YDL-UI.exe` if you want to use it.
-- `myCookies` is the path to a saved `cookies.txt`. It can be required if you need to download from instragram, 𝕏 or any video requiring an account to be logged in. Check [how to export cookies](https://github.com/Fred-Vatin/run-yt-dlp-from-browser/wiki/Export-cookies-to-use-in-yt‐dlp).
+You can safely modify the following variables to match your preferences:
 
-## How to run the script with parameters
+| Variable | Description |
+| :--- | :--- |
+| `$DownloadFolderName` | Name of the folder where files will be saved. It is automatically created in your default Downloads directory. |
+| `$UI_Path` | The absolute path to `YDL-UI.exe` (optional). |
+| `$browserCookies` | The browser to extract cookies from. See [Using your cookies in yt-dlp](https://github.com/Fred-Vatin/run-yt-dlp-from-browser/wiki/Using-your-cookies-in-yt%E2%80%90dlp). |
+| `$UseBrowser` | Set to `$true` to enable cookie extraction from the browser specified above. |
+| `$myCookies` | *Only be used if `UseBrowser` is $false*. Path to a local `cookies.txt` file. See [Exporting to cookies.txt](https://github.com/Fred-Vatin/run-yt-dlp-from-browser/wiki/Using-your-cookies-in-yt%E2%80%90dlp#exporting-to-cookiestxt). |
 
-- Open your file explorer and go to the `yt-download.ps1` file location.
-- Right-click on a empty space next to the `yt-download.ps1` file to open the context menu and click on `open in terminal`
+---
 
-<img width="400" height="328" alt="image" src="https://github.com/user-attachments/assets/2ab81060-8fb0-49eb-9951-37110b9a126f" />
+## 🚀 Usage via Terminal
 
-Run this command where `<parameter>` is described below.
+### How to run the script
+1. Navigate to the folder containing `yt-download.ps1` in File Explorer.
+2. Right-click an empty space and select **Open in Terminal**.
+3. Execute the script using the following syntax:
 ```pwsh
 & '.\yt-download.ps1' <parameter>
 ```
 
-## Command line parameters
+<img width="400" alt="Open in Terminal Context Menu" src="https://github.com/user-attachments/assets/2ab81060-8fb0-49eb-9951-37110b9a126f" />
 
-- `-help`
-  - Open help and display default paths in the console
-- `-man`
-  - Open this repo
-- `-install`
-  - Register the custom protocol `ytdl://` in the registry that will run this script with the parameter -url when called.
-- `-uninstall`
-  - Unregister the custom protocol `ytdl://` from the registry.
-- `-url`
-  - (run `-help` for detail)
+### Command Line Parameters
 
-## Setup userscript
+*   **`-help`**: Displays help information and current default paths in the console.
+*   **`-man`**: Opens this GitHub repository in your browser.
+*   **`-install`**: Registers the `ytdl://` custom protocol in the Windows Registry to trigger the script via URLs.
+*   **`-uninstall`**: Removes the `ytdl://` custom protocol from the registry.
+*   **`-url`**: Handles specific video URLs (run `-help` for detailed syntax).
 
-There is nothing to setup unless you want it to handle additional websites. Currently, it handles:
-- youtube
-- 𝕏
-- instagram
-- reddit
-- twitch
-- rutube
-- canalplus
+---
 
-If you need to add more, open Tampermonkey dashboard and edit `yt-dlp`. At the top, add a line among the existing ones like:
-```js
-// @match        *://*website-to-add.com/*
-```
+## 🌐 Browser Integration (Userscript)
 
-## How to download from your browser
+### Setup
+No configuration is required. The userscript is active on all websites but specifically targets **YouTube** and **YouTube Music** with dedicated UI elements.
 
-### Youtube and Youtube Music
+### Downloading from YouTube & YouTube Music
+A "Download" button is automatically injected into the top bar of the video player.
 
-On those sites, when you watch a video or listen a music piece, there will be a new button added at the top.
+<img alt="YouTube Download Button" src="https://github.com/user-attachments/assets/905a403c-ecbc-4521-bafb-ea58c22710b7" />
 
-<img alt="image" src="https://github.com/user-attachments/assets/905a403c-ecbc-4521-bafb-ea58c22710b7" />
+1. Click the button to open the format menu.
+2. Select your preferred quality/format.
+3. The PowerShell script will automatically launch and handle the download via `yt-dlp`.
 
-Clicking this button will open the powershell script and auto download the video or music with `yt-dlp`.
+### Downloading from other sites
+For sites without a dedicated button, use the Tampermonkey extension menu:
 
-### Other sites or other formats
+1. Click the **Tampermonkey icon** in your browser toolbar (ensure it is pinned).
+2. Select the desired download format from the script menu.
+3. **Shortcut Tip:** You can press the key corresponding to the underlined letter in the menu entry for faster access.
 
-On the other sites, there is no button but a menu when you click on the tampermonekey icon in your browser toolbar. If the icon doesn’t display, you need to pin it from the extensions list.
+<img alt="Tampermonkey Menu" src="https://github.com/user-attachments/assets/bed1fa17-9624-4fe1-9321-4745063a38ce" />
 
-<img alt="image" src="https://github.com/user-attachments/assets/bed1fa17-9624-4fe1-9321-4745063a38ce" />
-
-Click on any menu entry to download the desired format. While the menu is open, you can also press the key corresponding to the underlined letters.
-
-The `List formats` will display in the terminal all information about the available streams yt-dlp detect. It is useful to debug or edit the command line with custom parameters.
+> [!TIP]
+> Use the **List formats** option to view all available streams detected by `yt-dlp`. This is highly useful for debugging or when you need to use specific format codes.
