@@ -63,3 +63,7 @@ For sites without a dedicated button, use the Tampermonkey extension menu:
 
 > [!TIP]
 > Use the **List formats** option to view all available streams detected by `yt-dlp`. This is highly useful for debugging or when you need to use specific format codes.
+
+---
+
+- *[TIPS: Run the script as a command from everywhere](https://github.com/Fred-Vatin/run-yt-dlp-from-browser/wiki/TIPS:-Run-the-script-as-a-command-from-everywhere)*
