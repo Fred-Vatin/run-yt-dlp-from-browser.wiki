@@ -67,3 +67,7 @@ For sites without a dedicated button, use the Tampermonkey extension menu:
 ---
 
 - *[TIPS: Run the script as a command from everywhere](https://github.com/Fred-Vatin/run-yt-dlp-from-browser/wiki/TIPS:-Run-the-script-as-a-command-from-everywhere)*
+
+---
+
+[NEXT](https://github.com/Fred-Vatin/run-yt-dlp-from-browser/wiki/Using-your-cookies-in-yt%E2%80%90dlp)
