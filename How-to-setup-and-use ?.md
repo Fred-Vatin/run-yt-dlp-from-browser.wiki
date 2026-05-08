@@ -1,18 +1,53 @@
-## 🛠️ Configuration: `yt-download.ps1`
+## 🛠️ Configuration: `config.ps1`
 
-Open the `yt-download.ps1` file in your preferred code editor (e.g., VS Code, Notepad++) to customize your settings.
+Next to your `yt-download.ps1`, create a new file named `config.ps1`. Open it in your preferred code editor (e.g., VS Code, Notepad++) and paste this template:
+
+```pwsh
+<#*==========================================================================
+*	ℹ		This is your user configuration (config.ps1)
+  This file must be next to "yt-download.ps1"
+  Check https://github.com/Fred-Vatin/run-yt-dlp-from-browser/wiki/How-to-setup-and-use%E2%80%AF%3F
+===========================================================================#>
+
+# This folder name must exist as a child in the user downloads directory defined by the OS
+New-Variable -Name DownloadFolderName -Value "yt-dlp" -Option Constant
+
+New-Variable -Name UI_Path -Value "D:/Programmes/Internet/youtube-dl/YDL-UI_Portable/YDL-UI.exe" -Option Constant
+
+New-Variable -Name UseBrowserCookies -Value $true -Option Constant # true is recommended
+# Must be the name of a yt-dlp supported browser and optionnaly the name of the profile directory containing the cookies you need
+New-Variable -Name browserCookies -Value "firefox:oo49eawy.Youtube" -Option Constant
+New-Variable -Name myCookies -Value "D:/pathTo/cookies.txt" # it is recommended to not use such a file for security reason.
+
+New-Variable -Name templateNameChannel -Value "%(uploader|)s%(uploader& - )s%(title).70s.%(ext)s" -Option Constant
+New-Variable -Name templateNameTitle -Value "%(title).70s.%(ext)s" -Option Constant
+# if useTitle is true then use $templateNameTitle else $templateNameChannel
+New-Variable -Name useTitle -Value $true -Option Constant
+
+# default quality for video (make it compatible to upload on 𝕏)
+New-Variable -Name videoQuality -Value "bestvideo*[vcodec^=avc1]+bestaudio[acodec^=mp4a]/bestvideo*+bestaudio/best"
+# Videos will use this container
+New-Variable -Name videoContainer -Value "mp4" -Option Constant
+# set URLs for which the script will detect as audio
+New-Variable -Name autoAudio -Value @("https://music.youtube.com/watch?v=") -Option Constant
+# set default js runtime required in the new yt-dlp versions. Just comment if using Deno.
+New-Variable -Name jsRuntime -Value "bun" -Option Constant
+```
 
 ### User Variables
 
-You can safely modify the following variables to match your preferences:
+You can safely modify the following variables in `config.ps1` to match your preferences:
 
-| Variable | Description |
-| :--- | :--- |
-| `$DownloadFolderName` | Name of the folder where files will be saved. It is automatically created in your default Downloads directory. |
-| `$UI_Path` | The absolute path to `YDL-UI.exe` (optional). |
-| `$browserCookies` | The browser to extract cookies from. See [Using your cookies in yt-dlp](https://github.com/Fred-Vatin/run-yt-dlp-from-browser/wiki/Using-your-cookies-in-yt%E2%80%90dlp). |
-| `$UseBrowser` | Set to `$true` to enable cookie extraction from the browser specified above. |
-| `$myCookies` | *Only be used if `UseBrowser` is $false*. Path to a local `cookies.txt` file. See [Exporting to cookies.txt](https://github.com/Fred-Vatin/run-yt-dlp-from-browser/wiki/Using-your-cookies-in-yt%E2%80%90dlp#exporting-to-cookiestxt). |
+| Variable | Default | Description |
+| :--- | :--- |  :--- |
+| `$DownloadFolderName` | "yt-dlp" | Name of the folder where files will be saved. It is automatically created in your default Downloads directory. |
+| `$UI_Path` | "" | The absolute path to `YDL-UI.exe` (optional). |
+| `$browserCookies` | "firefox" | The browser to extract cookies from. See [Using your cookies in yt-dlp](https://github.com/Fred-Vatin/run-yt-dlp-from-browser/wiki/Using-your-cookies-in-yt%E2%80%90dlp). |
+| `$UseBrowserCookies` | $true | Set to `$true` to enable cookie extraction from the browser specified above. |
+| `$myCookies` | "" | *Only be used if `UseBrowser` is $false*. Path to a local `cookies.txt` file. See [Exporting to cookies.txt](https://github.com/Fred-Vatin/run-yt-dlp-from-browser/wiki/Using-your-cookies-in-yt%E2%80%90dlp#exporting-to-cookiestxt). |
+| `videoQuality` | "best" | Default quality for video |
+| `videoContainer` | "mp4" | Videos will be downloaded in this container |
+| `jsRuntime` | "bun" | js runtime required in the new yt-dlp versions |
 
 ---
 
