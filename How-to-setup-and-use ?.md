@@ -11,6 +11,8 @@ Next to your `yt-download.ps1`, create a new file named `config.ps1`. Open it in
 
 # This folder name must exist as a child in the user downloads directory defined by the OS
 New-Variable -Name DownloadFolderName -Value "yt-dlp" -Option Constant
+# Open the file explorer and select the downloaded file
+New-Variable -Name SelectDownloadedFile -Value $true -Option Constant
 
 New-Variable -Name UI_Path -Value "D:/Programmes/Internet/youtube-dl/YDL-UI_Portable/YDL-UI.exe" -Option Constant
 
