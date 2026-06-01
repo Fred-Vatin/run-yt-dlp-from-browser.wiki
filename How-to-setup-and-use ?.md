@@ -49,7 +49,7 @@ You can safely modify the following variables in `config.ps1` to match your pref
 | `$myCookies` | "" | *Only be used if `UseBrowser` is $false*. Path to a local `cookies.txt` file. See [Exporting to cookies.txt](https://github.com/Fred-Vatin/run-yt-dlp-from-browser/wiki/Using-your-cookies-in-yt%E2%80%90dlp#exporting-to-cookiestxt). |
 | `videoQuality` | "best" | Default quality for video |
 | `videoContainer` | "mp4" | Videos will be downloaded in this container |
-| `jsRuntime` | "bun" | js runtime required in the new yt-dlp versions |
+| `jsRuntime` | "bun" | js runtime required in the new yt-dlp versions. Check [this](https://github.com/yt-dlp/yt-dlp#strongly-recommended) to see which value is valid. |
 
 ---
 
