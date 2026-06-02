@@ -32,7 +32,9 @@ New-Variable -Name videoQuality -Value "bestvideo*[vcodec^=avc1]+bestaudio[acode
 New-Variable -Name videoContainer -Value "mp4" -Option Constant
 # set URLs for which the script will detect as audio
 New-Variable -Name autoAudio -Value @("https://music.youtube.com/watch?v=") -Option Constant
-# set default js runtime required in the new yt-dlp versions. Just comment if using Deno.
+# set default js runtime required in the new yt-dlp versions. This will improve download speed a lot. The download can also fail without it
+# Just comment to let yt-dlp search for installed js runtime or use a fallback (slow)
+# check: https://github.com/yt-dlp/yt-dlp/wiki/ejs
 New-Variable -Name jsRuntime -Value "bun" -Option Constant
 ```
 
