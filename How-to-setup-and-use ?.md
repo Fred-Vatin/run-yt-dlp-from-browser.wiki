@@ -39,6 +39,9 @@ New-Variable -Name autoAudio -Value @("https://music.youtube.com/watch?v=") -Opt
 # Just comment to let yt-dlp search for installed js runtime or use a fallback (slow)
 # check: https://github.com/yt-dlp/yt-dlp/wiki/ejs
 New-Variable -Name jsRuntime -Value "bun" -Option Constant
+
+# If some chars display weirdly or you want to be sure to see the original yt-dlp output, set it to $false
+New-Variable -Name UseColorfulOutput -Value $true -Option Constant
 ```
 
 ### User Variables
