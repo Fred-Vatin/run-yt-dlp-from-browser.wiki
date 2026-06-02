@@ -11,6 +11,9 @@ Next to your `yt-download.ps1`, create a new file named `config.ps1`. Open it in
 
 # This folder name must exist as a child in the user downloads directory defined by the OS
 New-Variable -Name DownloadFolderName -Value "yt-dlp" -Option Constant
+# If of some reason you want to use another parent download directory you can uncomment this line
+# Keep in mind that files will be downloaded to "$DownloadsPath/DownloadFolderName"
+# New-Variable -Name DownloadsPath -Value "D:/Download" -Option Constant
 # Open the file explorer and select the downloaded file
 New-Variable -Name SelectDownloadedFile -Value $true -Option Constant
 
