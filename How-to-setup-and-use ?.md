@@ -42,22 +42,30 @@ New-Variable -Name jsRuntime -Value "bun" -Option Constant
 
 # If some chars display weirdly or you want to be sure to see the original yt-dlp output, set it to $false
 New-Variable -Name UseColorfulOutput -Value $true -Option Constant
+
+# Play a sound in case of Success or Error. On Linux, the same sound will be played
+New-Variable -Name PlaySound -Value $true -Option Constant
+
 ```
 
 ### User Variables
 
 You can safely modify the following variables in `config.ps1` to match your preferences:
 
-| Variable | Default | Description |
-| :--- | :--- |  :--- |
-| `$DownloadFolderName` | "yt-dlp" | Name of the folder where files will be saved. It is automatically created in your default Downloads directory. |
-| `$UI_Path` | "" | The absolute path to `YDL-UI.exe` (optional). |
-| `$browserCookies` | "firefox" | The browser to extract cookies from. See [Using your cookies in yt-dlp](https://github.com/Fred-Vatin/run-yt-dlp-from-browser/wiki/Using-your-cookies-in-yt%E2%80%90dlp). |
-| `$UseBrowserCookies` | $true | Set to `$true` to enable cookie extraction from the browser specified above. |
-| `$myCookies` | "" | *Only be used if `UseBrowser` is $false*. Path to a local `cookies.txt` file. See [Exporting to cookies.txt](https://github.com/Fred-Vatin/run-yt-dlp-from-browser/wiki/Using-your-cookies-in-yt%E2%80%90dlp#exporting-to-cookiestxt). |
-| `videoQuality` | "best" | Default quality for video |
-| `videoContainer` | "mp4" | Videos will be downloaded in this container |
-| `jsRuntime` | "bun" | js runtime required in the new yt-dlp versions. Check [this](https://github.com/yt-dlp/yt-dlp#strongly-recommended) to see which value is valid. |
+| Variable             | Default       | Description                                                                                                                                                                                                                                   |
+| :------------------- | :------------ | :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `DownloadFolderName` | "yt-dlp"      | Name of the folder where files will be saved. It is automatically created in your default Downloads directory.                                                                                                                                |
+| `DownloadsPath`      | Downloads Dir | You can force another Path for your downloads but the full path will be `$DownloadsPath/$DownloadFolderName`.                                                                                                                                 |
+| `UI_Path`            | ""            | The absolute path to `YDL-UI.exe` (optional).                                                                                                                                                                                                 |
+| `browserCookies`     | "firefox"     | The browser to extract cookies from. See [Using your cookies in yt-dlp](https://github.com/Fred-Vatin/run-yt-dlp-from-browser/wiki/Using-your-cookies-in-yt%E2%80%90dlp).                                                                     |
+| `UseBrowserCookies`  | $true         | Set to `$true` to enable cookie extraction from the browser specified above.                                                                                                                                                                  |
+| `myCookies`          | ""            | _Only be used if `UseBrowserCookies` is $false_. Path to a local `cookies.txt` file. See [Exporting to cookies.txt](https://github.com/Fred-Vatin/run-yt-dlp-from-browser/wiki/Using-your-cookies-in-yt%E2%80%90dlp#exporting-to-cookiestxt). |
+| `videoQuality`       | "best"        | Default quality for video                                                                                                                                                                                                                     |
+| `videoContainer`     | "mp4"         | Videos will be downloaded in this container                                                                                                                                                                                                   |
+| `jsRuntime`          | None          | js runtime required in the new yt-dlp versions. Check [this](https://github.com/yt-dlp/yt-dlp#strongly-recommended) to see which value is valid.                                                                                              |
+| `UseColorfulOutput`  | $true         | Fancy the `yt-dlp` output.                                                                                                                                                                                                                    |
+| `PlaySound`          | $true         | Play a sound in case of _Success_ or _Error_. On Linux, the same sound will be played.                                                                                                                                                        |
+
 
 ---
 
